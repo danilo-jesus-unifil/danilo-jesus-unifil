@@ -1,30 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 224" width="520" height="224" role="img" aria-label="Linguagens mais usadas">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 242" width="520" height="242" role="img" aria-label="Linguagens mais usadas">
 <defs><linearGradient id="profile-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0e0c16"/><stop offset="1" stop-color="#0b0910"/></linearGradient></defs>
 <rect width="100%" height="100%" rx="14" fill="url(#profile-bg)"/>
-<rect x="5" y="5" width="510" height="214" rx="11" fill="none" stroke="#d4a24e" stroke-opacity="0.35"/>
-<rect x="7" y="7" width="506" height="210" rx="10" fill="#0e0c16" fill-opacity="0.52" stroke="#d4a24e" stroke-opacity="0.24"/>
+<rect x="5" y="5" width="510" height="232" rx="11" fill="none" stroke="#d4a24e" stroke-opacity="0.35"/>
+<rect x="7" y="7" width="506" height="228" rx="10" fill="#0e0c16" fill-opacity="0.52" stroke="#d4a24e" stroke-opacity="0.24"/>
 <text x="21" y="33" fill="#e8c07a" font-family="'Atkinson Hyperlegible Next', 'Noto Sans', sans-serif" font-size="12" font-weight="700" letter-spacing="0.65">Linguagens mais usadas</text>
 <line x1="19" y1="48" x2="499" y2="48" stroke="#d4a24e" stroke-opacity="0.18"/>
 <text x="21" y="69" fill="#f4ecdd" font-family="'Atkinson Hyperlegible Next', 'Noto Sans', sans-serif" font-size="11">Rust</text>
 <rect x="152" y="60" width="227" height="11" rx="5.5" fill="#1d1729"/>
-<rect x="152" y="60" width="142" height="11" rx="5.5" fill="#dea584"/>
-<text x="391" y="69" fill="#a89a80" font-family="'Atkinson Hyperlegible Next', 'Noto Sans', sans-serif" font-size="9">62.7% · 602.7 KB</text>
+<rect x="152" y="60" width="138" height="11" rx="5.5" fill="#dea584"/>
+<text x="391" y="69" fill="#a89a80" font-family="'Atkinson Hyperlegible Next', 'Noto Sans', sans-serif" font-size="9">61.1% · 602.7 KB</text>
 <text x="21" y="87" fill="#f4ecdd" font-family="'Atkinson Hyperlegible Next', 'Noto Sans', sans-serif" font-size="11">HTML</text>
 <rect x="152" y="78" width="227" height="11" rx="5.5" fill="#1d1729"/>
-<rect x="152" y="78" width="53" height="11" rx="5.5" fill="#e34c26"/>
-<text x="391" y="87" fill="#a89a80" font-family="'Atkinson Hyperlegible Next', 'Noto Sans', sans-serif" font-size="9">23.7% · 227.6 KB</text>
+<rect x="152" y="78" width="57" height="11" rx="5.5" fill="#e34c26"/>
+<text x="391" y="87" fill="#a89a80" font-family="'Atkinson Hyperlegible Next', 'Noto Sans', sans-serif" font-size="9">25.2% · 248.7 KB</text>
 <text x="21" y="105" fill="#f4ecdd" font-family="'Atkinson Hyperlegible Next', 'Noto Sans', sans-serif" font-size="11">Slint</text>
 <rect x="152" y="96" width="227" height="11" rx="5.5" fill="#1d1729"/>
 <rect x="152" y="96" width="14" height="11" rx="5.5" fill="#2379F4"/>
-<text x="391" y="105" fill="#a89a80" font-family="'Atkinson Hyperlegible Next', 'Noto Sans', sans-serif" font-size="9">6.5% · 62.1 KB</text>
+<text x="391" y="105" fill="#a89a80" font-family="'Atkinson Hyperlegible Next', 'Noto Sans', sans-serif" font-size="9">6.3% · 62.1 KB</text>
 <text x="21" y="123" fill="#f4ecdd" font-family="'Atkinson Hyperlegible Next', 'Noto Sans', sans-serif" font-size="11">Shell</text>
 <rect x="152" y="114" width="227" height="11" rx="5.5" fill="#1d1729"/>
 <rect x="152" y="114" width="10" height="11" rx="5.5" fill="#89e051"/>
-<text x="391" y="123" fill="#a89a80" font-family="'Atkinson Hyperlegible Next', 'Noto Sans', sans-serif" font-size="9">4.6% · 44.6 KB</text>
+<text x="391" y="123" fill="#a89a80" font-family="'Atkinson Hyperlegible Next', 'Noto Sans', sans-serif" font-size="9">4.5% · 44.6 KB</text>
 <text x="21" y="141" fill="#f4ecdd" font-family="'Atkinson Hyperlegible Next', 'Noto Sans', sans-serif" font-size="11">CSS</text>
 <rect x="152" y="132" width="227" height="11" rx="5.5" fill="#1d1729"/>
-<rect x="152" y="132" width="3" height="11" rx="5.5" fill="#663399"/>
-<text x="391" y="141" fill="#a89a80" font-family="'Atkinson Hyperlegible Next', 'Noto Sans', sans-serif" font-size="9">1.7% · 16.0 KB</text>
+<rect x="152" y="132" width="4" height="11" rx="5.5" fill="#663399"/>
+<text x="391" y="141" fill="#a89a80" font-family="'Atkinson Hyperlegible Next', 'Noto Sans', sans-serif" font-size="9">1.8% · 18.1 KB</text>
 <text x="21" y="159" fill="#f4ecdd" font-family="'Atkinson Hyperlegible Next', 'Noto Sans', sans-serif" font-size="11">Python</text>
 <rect x="152" y="150" width="227" height="11" rx="5.5" fill="#1d1729"/>
 <rect x="152" y="150" width="2" height="11" rx="5.5" fill="#3572A5"/>
@@ -33,4 +33,8 @@
 <rect x="152" y="168" width="227" height="11" rx="5.5" fill="#1d1729"/>
 <rect x="152" y="168" width="2" height="11" rx="5.5" fill="#012456"/>
 <text x="391" y="177" fill="#a89a80" font-family="'Atkinson Hyperlegible Next', 'Noto Sans', sans-serif" font-size="9">0.3% · 3.3 KB</text>
+<text x="21" y="195" fill="#f4ecdd" font-family="'Atkinson Hyperlegible Next', 'Noto Sans', sans-serif" font-size="11">JavaScript</text>
+<rect x="152" y="186" width="227" height="11" rx="5.5" fill="#1d1729"/>
+<rect x="152" y="186" width="2" height="11" rx="5.5" fill="#f1e05a"/>
+<text x="391" y="195" fill="#a89a80" font-family="'Atkinson Hyperlegible Next', 'Noto Sans', sans-serif" font-size="9">0.1% · 1.4 KB</text>
 </svg>
